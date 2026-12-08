@@ -29,14 +29,17 @@ Progetto **workflow e agenti AI** che tolgono lavoro manuale alle PMI: raccolta 
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 </p>
 
-## 📂 Progetti
+## ⭐ Progetto principale
+### [LeadPilot](https://github.com/laino23/leadpilot)
+Sistema di lead generation B2B su n8n **a costo zero**: OpenStreetMap → pulizia e deduplica → scoring → avviso Telegram per i lead caldi → report PDF settimanale.
+
+## 📂 Moduli e altri progetti
 | Progetto | Descrizione | Stato |
 |---|---|---|
 | [**n8n-ai-lead-qualifier**](https://github.com/laino23/n8n-ai-lead-qualifier) | Agente che qualifica i lead B2B in chat e assegna uno score 0–100, in locale con Ollama | ✅ demo |
 | [**n8n-lead-cleaner**](https://github.com/laino23/n8n-lead-cleaner) | Normalizza, deduplica e assegna uno score ai lead grezzi da OSM, annunci e CSV | ✅ funzionante |
 | [**n8n-telegram-lead-alert**](https://github.com/laino23/n8n-telegram-lead-alert) | Avviso Telegram istantaneo per i lead caldi, senza doppi avvisi | ✅ funzionante |
 | [**n8n-lead-report-pdf**](https://github.com/laino23/n8n-lead-report-pdf) | Report PDF settimanale dei lead con KPI, generato in locale con Gotenberg | ✅ funzionante |
-| **LeadPilot** | Lead generation: normalizzazione, deduplica, scoring, notifiche Telegram e report PDF | 🚧 in sviluppo |
 
 ## 🌱 Sto approfondendo
 Conversation design · NLU/NLG · agenti vocali · RAG
