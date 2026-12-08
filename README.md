@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ciao, sono Andrii 👋
 
-<!--
-**laino23/laino23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Automazioni n8n · AI agent · Lead generation**
 
-Here are some ideas to get you started:
+Progetto workflow e agenti AI che tolgono lavoro manuale alle PMI: raccolta e scoring dei lead, integrazioni tra strumenti, notifiche e report automatici.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Stack
+`n8n` · `Ollama` / LLM locali · `Google Sheets` · `Supabase` · `Telegram API` · `Gotenberg (PDF)` · prompt engineering
+
+### 📂 Progetti
+- **[n8n-ai-lead-qualifier](https://github.com/laino23/n8n-ai-lead-qualifier)** – agente conversazionale che qualifica i lead B2B e restituisce uno score 0–100, in locale con Ollama.
+- **LeadPilot** *(in sviluppo)* – sistema di lead generation: normalizzazione, deduplica, scoring e invio su Telegram.
+
+### 📫 Contatti
+Bologna / Emilia-Romagna · disponibile anche da remoto
