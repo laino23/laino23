@@ -33,6 +33,7 @@ Progetto **workflow e agenti AI** che tolgono lavoro manuale alle PMI: raccolta 
 | Progetto | Descrizione | Stato |
 |---|---|---|
 | [**n8n-ai-lead-qualifier**](https://github.com/laino23/n8n-ai-lead-qualifier) | Agente che qualifica i lead B2B in chat e assegna uno score 0–100, in locale con Ollama | ✅ demo |
+| [**n8n-lead-cleaner**](https://github.com/laino23/n8n-lead-cleaner) | Normalizza, deduplica e assegna uno score ai lead grezzi da OSM, annunci e CSV | ✅ funzionante |
 | **LeadPilot** | Lead generation: normalizzazione, deduplica, scoring, notifiche Telegram e report PDF | 🚧 in sviluppo |
 
 ## 🌱 Sto approfondendo
